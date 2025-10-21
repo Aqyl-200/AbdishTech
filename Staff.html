@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Staff log in </title>
+    <link rel="stylesheet" href="style.css">
+    
+  </head>
+  <body>
+    <div class="staff-containter" style="width: 300px; mrgin: 50px auto; padding: 20px; border: 1px solid #ccc; border-radius= 10px; box-shadow: 2px 2px 12px rgba(0,0,0,0.1)">
+      <h2 style="text-align:center">Admin portal</h2>
+      <form action="staff.php" method="post">
+        
+    <label for="admin">Admin:</label>
+    <input type="text" id="admin" name="admin" placeholder="Enter admin name" required
+           style="width: 100%; padding: 8px; margin: 8px 0; box-sizing: border-box;">
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" placeholder="Enter your password" required
+           style="width: 100%; padding: 8px; margin: 8px 0; box-sizing: border-box;">
+
+    <button  type="submit" style="width: 100%; padding: 10px; background-color: #007BFF; color: white; border: none; border-radius: 5px; cursor: pointer;" >
+      Login
+    </button>
+      </form>
+    </div>
+    <p> Note: use your worker ID as password in the form:
+    <br>
+   #A1234X
+    </p>
+  </body>
+</html>

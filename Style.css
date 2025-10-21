@@ -1,0 +1,28 @@
+body {
+    font-family: Times New Roman, Sans-Serif;
+    background-color: #69ccf5c4;
+}
+
+h1 {
+    color: Blue;
+    text-align: center;
+}
+h2 {
+  color: Gold;
+  text-align: center;
+  h3 { 
+    color: Green;
+    text-align: left;
+}
+button {
+    background-color: yellow ;
+    color: gold;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #218838; /* changes on hover */
+}

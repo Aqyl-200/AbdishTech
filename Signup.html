@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title> sign up</title>
+</head>
+<body>
+  <div class="signup-container" style="width: 300px; margin: 50px auto; padding: 20px; border: 1px solid #ccc; border-radius: 10px; box-shadow: 2px 2px 12px rgba(0,0,0,0.1);">
+
+  <h2 style="text-align:center;">signup</h2>
+
+  <form action="signup.php" method="post">
+    
+    <label for="username">full name:</label>
+    <input type="text" id="username" name="username" placeholder="Enter your username" required
+           style="width: 100%; padding: 8px; margin: 8px 0; box-sizing: border-box;">
+<label for="email">Email:</label> 
+<input type="email" id="email" name="email" placeholder="Enter your email" required
+         style="width: 100%; padding: 8px; margin: 8px 0; box-sizing: border-box;">
+<label for="phone">Phone Number:</label>
+<input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required pattern="[0-9]{10}"
+          style="width: 100%; padding: 8px; margin: 8px 0; box-sizing: border-box;">
+    <label for="password">Password:</label>
+    <input type="password" id="confirm-password" name="confirm_password" placeholder="Enter a password" required
+           style="width: 100%; padding: 8px; margin: 8px 0; box-sizing: border-box;">
+
+    <label for=" confirm-password"> Confirm Password:</label>
+    <input type="password" id="password" name="password" placeholder="Repeat your password" required
+           style="width: 100%; padding: 8px; margin: 8px 0; box-sizing: border-box;">
+
+    <button type="submit" style="width: 100%; padding: 10px; background-color: #007BFF; color: white; border: none; border-radius: 5px; cursor: pointer;">
+      Register 
+    </button>
+</form>
+</div>
+<link rel="stylesheet" href="style.css">
+</body>
+</html>
